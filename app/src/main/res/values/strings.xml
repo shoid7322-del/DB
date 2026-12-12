@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">1111 VPN</string>
+    <string name="brand_tagline">ENCRYPTED GAMING TUNNEL</string>
+
+    <string name="nav_home">Tunnel</string>
+    <string name="nav_servers">Nodes</string>
+    <string name="nav_gaming">Gaming</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_connected">TUNNEL PROTECTED</string>
+    <string name="status_connecting">ESTABLISHING TUNNEL…</string>
+    <string name="status_reconnecting">RECONNECTING…</string>
+    <string name="status_disconnected">STANDBY · UNPROTECTED</string>
+    <string name="status_error">TUNNEL ERROR</string>
+
+    <string name="action_connect">TAP TO CONNECT</string>
+    <string name="action_disconnect">TAP TO DISCONNECT</string>
+    <string name="action_cancel">CANCEL</string>
+
+    <string name="label_download">DOWNLOAD</string>
+    <string name="label_upload">UPLOAD</string>
+    <string name="label_ping">PING</string>
+    <string name="label_stability">STABILITY</string>
+    <string name="label_duration">SESSION TIME</string>
+    <string name="label_queries_protected">DNS PROTECTED</string>
+    <string name="label_leaks_blocked">IPV6 LEAKS BLOCKED</string>
+
+    <string name="gaming_mode_title">Gaming Optimization Mode</string>
+    <string name="gaming_mode_subtitle">Selects lowest-latency edge resolver and keeps game packets on direct zero-overhead routes while encrypting DNS.</string>
+    <string name="gaming_fairplay_title">Fair-Play &amp; Integrity Guarantee</string>
+    <string name="gaming_fairplay_body">1111 VPN operates strictly at the Android VpnService network layer. It never modifies game files, memory, or touch inputs—preserving 100% fair gameplay in Free Fire and all competitive titles.</string>
+
+    <string name="notification_channel_name">1111 VPN Tunnel</string>
+    <string name="notification_channel_desc">Shows active encrypted VPN tunnel status and session controls.</string>
+    <string name="notification_action_disconnect">Disconnect</string>
+</resources>

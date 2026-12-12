@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cyber Shield Outer -->
+    <path
+        android:fillColor="#10192D"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:pathData="M54,12 L88,26 L88,60 C88,82 72,98 54,102 C36,98 20,82 20,60 L20,26 Z" />
+    <!-- Inner Shield -->
+    <path
+        android:fillColor="#16223B"
+        android:strokeColor="#2979FF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,18 L80,29 L80,58 C80,76 68,90 54,94 C40,90 28,76 28,58 L28,29 Z" />
+    <!-- Stylized 1111 Neon Bars -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M39,42 h4 v24 h-4 z M47,42 h4 v24 h-4 z M57,42 h4 v24 h-4 z M65,42 h4 v24 h-4 z" />
+</vector>

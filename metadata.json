@@ -1,0 +1,6 @@
+{
+  "name": "1111 VPN",
+  "description": "Premium gaming-style Android VPN application with encrypted DNS tunnel, real-time speed and latency telemetry, DNS leak protection, and gaming optimization mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
